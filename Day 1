@@ -1,1 +1,35 @@
+# Day 1 – Environment Setup and Resource Group Creation
 
+**Date:** 12 December 2026
+
+## Objective
+Prepare the Azure environment and create the first resource group for the Azure Infrastructure and Security project.
+
+## Tasks Completed
+- Verified that the Azure for Students subscription was active.
+- Verified that the account had Owner permissions.
+- Prepared the GitHub repository.
+- Created the Azure Resource Group `rg-azsec-foundation`.
+- Selected **West India** as the Azure region.
+- Added the resource tags confirmed in the Azure portal.
+
+## Resource Group Details
+
+| Configuration | Value |
+|---|---|
+| Resource Group | `rg-azsec-foundation` |
+| Azure Region | West India |
+| Environment tag | `Lab` |
+| Project tag | `AzureSecurityFoundation` |
+
+## Learning Outcome
+Learned how to create an Azure Resource Group, select an Azure region, and use resource tags to organize Azure resources.
+
+## Evidence
+The Resource Group configuration screenshot will be stored in the repository's `evidence/` directory after sensitive subscription and tenant information has been hidden.
+
+## Cost and Safety Notes
+This is a learning project using an Azure for Students subscription. No billable resources are intended to be deployed without checking their pricing and subscription eligibility first.
+
+## Status
+**Day 1 – Environment Setup and Resource Group Creation: Completed.**
