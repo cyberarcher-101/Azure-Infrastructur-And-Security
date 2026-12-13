@@ -1,1 +1,32 @@
 
+## Day 2 – Azure Virtual Network Design
+
+### Objective
+Plan and deploy an Azure Virtual Network (VNet) with separate Web and Application subnets to establish basic network segmentation.
+
+### Network Address Plan
+
+| Component | Name | IP Address Range |
+|---|---|---|
+| Virtual Network | vnet-azsec-01 | 10.20.0.0/16 |
+| Web Subnet | snet-web | 10.20.1.0/24 |
+| Application Subnet | snet-app | 10.20.2.0/24 |
+
+### Tasks
+- [ ] Plan the VNet address space.
+- [ ] Create the Azure Virtual Network.
+- [ ] Create the Web subnet.
+- [ ] Create the Application subnet.
+- [ ] Verify subnet address ranges and boundaries.
+- [ ] Capture configuration screenshots.
+- [ ] Document implementation and validation results.
+
+### Expected Outcome
+A virtual network with two separate subnets, providing logical segmentation between the Web and Application tiers.
+
+### Evidence
+Screenshots will be added to the `evidence/` folder after implementation.
+
+### Status
+In Progress
+
