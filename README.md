@@ -31,7 +31,8 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 ### Progress
 
 - [x] Day 1 – Environment setup and resource group creation
-- [ ] Day 2 – Virtual network and subnet configuration
+- [x] Day 2 – Virtual network and Web/Application subnet creation
+- [ ] Day 2 – Verify subnet configuration and add evidence screenshots
 - [ ] Further tasks will be added as they are planned and completed.
 
 ### Current Environment
@@ -41,6 +42,8 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 | Cloud platform | Microsoft Azure |
 | Subscription | Azure for Students |
 | Resource group | `rg-azsec-foundation` |
-| Region | West India |
+| Region | India South Central |
 | Environment tag | `Lab` |
 | Project tag | `AzureSecurityFoundation` |
+
+See [Day 2 documentation](Day%202/README.md) for the network address plan, implementation notes, and evidence checklist.
