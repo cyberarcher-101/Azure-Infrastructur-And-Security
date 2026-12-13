@@ -1,6 +1,5 @@
 # Day 1 Evidence
 
-Save the Azure Portal screenshot for Day 1 in this folder.
 
 Recommended filename:
 
