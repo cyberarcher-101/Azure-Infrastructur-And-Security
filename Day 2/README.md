@@ -46,6 +46,33 @@ The Web and Application subnet ranges are within the VNet address space and do n
 
 The initial VNet deployment in West India was denied by an Azure Policy assignment named **Allowed resource deployment regions** (`sys.regionrestriction`). The policy allowed only specific deployment regions. The deployment succeeded after selecting **India South Central**, an allowed region. The VNet address plan was retained.
 
+## Topic Summary – Azure Virtual Network and Subnets
+
+### What is an Azure Virtual Network?
+An Azure Virtual Network (VNet) is a private network boundary in Azure that allows supported resources to communicate with one another, with on-premises networks and with the internet when connectivity is configured. It provides the network foundation for cloud workloads.
+
+A subnet is a smaller IP address range within a VNet. Subnets divide the virtual network into logical segments so that different workload tiers can be organized and controlled separately.
+
+### Why did we create it?
+We created `vnet-azsec-01` to establish the private network for our lab. We divided it into a Web subnet and an Application subnet to separate two workload roles. This prepares the environment for applying different network security controls to each tier.
+
+### Advantages
+- **Network isolation and organization:** Resources can be grouped into logical network segments.
+- **Private communication:** Azure resources can communicate over private IP addresses within the VNet when network rules and routes permit it.
+- **Security integration:** Subnets can be associated with Network Security Groups and other supported network controls.
+- **Connectivity options:** VNets support connectivity patterns such as VNet peering, VPN Gateway and ExpressRoute, subject to configuration and service requirements.
+- **Address planning:** CIDR ranges provide a structured way to allocate private IP addresses.
+
+### Limitations and considerations
+- Creating subnets alone does not enforce traffic filtering; security controls such as NSGs and appropriate routing must be configured.
+- Address ranges must be planned carefully to avoid overlap with connected networks.
+- Some Azure services require dedicated subnet sizes, names or delegation settings.
+- VNet connectivity does not automatically mean every workload should be allowed to communicate; routing and security rules still matter.
+- Network configuration can become complex as the number of subnets, peerings, routes and connected networks increases.
+
+### What we accomplished today
+We deployed `vnet-azsec-01` and created separate Web and Application subnets. We verified that the subnet ranges sit within the VNet address space and do not overlap. This gives the project a segmented network foundation for the NSGs configured on Day 3.
+
 ## Evidence
 
 Screenshots are stored in the [evidence folder](evidence/):
