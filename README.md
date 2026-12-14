@@ -1,7 +1,6 @@
 # Azure Infrastructure and Security
 
 ## Overview
-
 This repository documents my hands-on journey into Microsoft Azure infrastructure and cloud security. It focuses on building, configuring, and securing cloud resources through practical implementation, validation, and clear technical documentation.
 
 The project is designed as a progressive learning portfolio, using an Azure for Students subscription and prioritising cost-conscious implementation.
@@ -32,8 +31,10 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 
 - [x] Day 1 – Environment setup and resource group creation
 - [x] Day 2 – Virtual network and Web/Application subnet creation
-- [ ] Day 2 – Verify subnet configuration and add evidence screenshots
-- [ ] Further tasks will be added as they are planned and completed.
+- [x] Day 3 – Create Web and Application NSGs, associate them with the correct subnets, and review default inbound/outbound rules
+- [ ] Day 3 – Upload redacted Azure portal evidence screenshots
+- [ ] Day 4 – Configure and document custom NSG security rules
+- [ ] Remaining tasks – Continue according to the project SOP
 
 ### Current Environment
 
@@ -42,8 +43,14 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 | Cloud platform | Microsoft Azure |
 | Subscription | Azure for Students |
 | Resource group | `rg-azsec-foundation` |
-| Region | India South Central |
+| Region | India South Central (recorded in Day 2 documentation; verify against the deployed resource group) |
 | Environment tag | `Lab` |
 | Project tag | `AzureSecurityFoundation` |
 
-See [Day 2 documentation](Day%202/README.md) for the network address plan, implementation notes, and evidence checklist.
+### Daily Documentation
+
+- [Day 1 – Environment setup and resource group creation](Day%201/README.md)
+- [Day 2 – Virtual network and subnet configuration](Day%202/README.md)
+- [Day 3 – Network Security Groups and subnet association](Day%203/README.md)
+
+**Documentation note:** Day 2 currently contains network address ranges that need to be reconciled with the approved project SOP and the actual Azure portal configuration before the final architecture is published.
