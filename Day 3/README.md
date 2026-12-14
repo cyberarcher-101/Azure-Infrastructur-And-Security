@@ -47,6 +47,41 @@ Key points reviewed:
 
 No custom NSG rules were added during Day 3. Custom traffic rules are scheduled for Day 4.
 
+## Topic Summary – Azure Network Security Groups (NSGs)
+
+### What is an NSG?
+A Network Security Group is an Azure network security control that contains rules to allow or deny inbound and outbound network traffic. Rules can match traffic using properties such as source and destination IP addresses, ports, protocols and direction.
+
+An NSG can be associated with a subnet or a network interface (NIC). When associated with a subnet, its rules apply to the supported network traffic for resources in that subnet.
+
+### Why did we create two NSGs?
+We created `nsg-web-01` for the Web subnet and `nsg-app-01` for the Application subnet. Separate NSGs let us define and manage different traffic policies for each workload tier. This supports segmentation and the principle of allowing only the traffic each tier requires.
+
+### How do NSG rules work?
+- Rules are evaluated by priority, from the lowest numerical value to the highest.
+- The first matching rule determines the allow or deny decision.
+- Inbound rules evaluate traffic entering the protected resource or subnet.
+- Outbound rules evaluate traffic leaving it.
+- Azure includes default rules, including virtual-network and Azure Load Balancer allowances and catch-all deny rules. Custom rules can take precedence when they have a higher priority (lower number).
+
+### Advantages
+- **Traffic filtering:** Allows or denies network traffic using IP addresses, ports, protocols and direction.
+- **Subnet-level control:** A single NSG association can apply a common policy to resources in a subnet.
+- **Workload separation:** Different NSGs can enforce different policies for Web and Application tiers.
+- **Stateful filtering:** Return traffic for an allowed connection is automatically permitted; a separate reverse-direction rule is not normally required.
+- **Rule visibility:** Rules and priorities can be reviewed and managed centrally in Azure.
+
+### Limitations and considerations
+- NSGs provide network-layer and transport-layer filtering; they do not inspect application payloads like a Web Application Firewall or provide full next-generation firewall capabilities.
+- NSGs do not replace identity controls, endpoint protection, threat detection or security monitoring.
+- A rule that is too broad can expose workloads to unnecessary traffic.
+- Large or poorly documented rule sets can become difficult to maintain and troubleshoot.
+- An NSG association by itself does not prove that traffic is correctly filtered; effective rules, routing and actual workload traffic must be validated.
+- When NSGs are associated at both subnet and NIC levels, the effective result depends on the combined rule evaluation at both points.
+
+### What we accomplished today
+We created two NSGs, associated each with its intended subnet, and reviewed the default inbound and outbound rules. We did not add custom rules; that work is planned for Day 4. No VMs or application workloads have been deployed, so Day 3 validates configuration and association rather than packet-level traffic behaviour.
+
 ## Validation
 
 | Validation item | Result |
@@ -80,5 +115,5 @@ Do not upload screenshots containing subscription IDs, tenant IDs, personal emai
 
 **Day 3 implementation:** Completed, as reported.  
 **Portal evidence upload:** Pending.  
-**GitHub documentation:** Added.  
+**GitHub documentation:** Updated with topic summary.  
 **Custom NSG rules:** Not in scope for Day 3; planned for Day 4.
