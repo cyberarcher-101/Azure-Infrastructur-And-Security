@@ -86,4 +86,3 @@ Screenshots are stored in the [evidence folder](evidence/):
 
 **Implementation:** Complete.  
 **Validation:** Address space and subnet ranges verified in the Azure portal.  
-**Evidence:** Uploaded to GitHub; one duplicated subnet screenshot remains to be replaced with a distinct Application subnet detail capture.
