@@ -42,9 +42,16 @@ The Azure portal evidence confirms the VNet address space is `10.0.0.0/16`. The 
 
 The Web and Application subnet ranges are within the VNet address space and do not overlap. The portal also displayed a successful VNet deployment notification.
 
-## Troubleshooting Note
+## Troubleshooting Note – Azure Region Restriction During VNet Deployment
 
-The initial VNet deployment in West India was denied by an Azure Policy assignment named **Allowed resource deployment regions** (`sys.regionrestriction`). The policy allowed only specific deployment regions. The deployment succeeded after selecting **India South Central**, an allowed region. The VNet address plan was retained.
+During the initial attempt to create `vnet-azsec-01`, we selected the **West India** region. Azure rejected the deployment because the subscription had an Azure Policy assignment named **Allowed resource deployment regions** (`sys.regionrestriction`). This policy restricts which Azure regions can be used to deploy resources under the subscription; therefore, the selected region was not permitted by the policy.
+
+To identify the cause, we reviewed the failed deployment details in the Azure portal rather than assuming that the VNet configuration or address ranges were incorrect. The deployment error identified the region-restriction policy assignment, which showed that this was a subscription policy restriction and not a problem with the VNet name, CIDR address space, or subnet configuration.
+
+**Remediation:** We changed the deployment region from **West India** to **India South Central**, which was permitted by the policy. We then retried the VNet deployment, and Azure reported that the deployment succeeded. We retained the planned VNet address space (`10.0.0.0/16`) and subnet address plan.
+
+**What we learned:** Azure resource deployment can be restricted by Azure Policy, including policies that limit allowed locations. When a deployment fails, inspect the deployment error details and policy information to identify the actual cause before changing unrelated configuration. Always choose a region permitted by the subscription's policy assignments.
+
 
 ## Topic Summary – Azure Virtual Network and Subnets
 
