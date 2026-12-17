@@ -141,7 +141,7 @@ Separate per-rule screenshots and a separate traffic-matrix screenshot were not 
 | Custom SSH/RDP deny rules configured in both NSGs | Completed, as reported |
 | Default rules retained | Completed, as reported |
 | Rule priority and intended traffic matrix reviewed | Completed, as reported |
-| Screenshot evidence committed to GitHub | Pending |
+| Screenshot evidence committed to GitHub | Completed, as reported |
 | Packet-level connectivity testing | Not performed |
 
 **Testing limitation:** No virtual machines or application workloads are deployed in this baseline. Therefore, this day documents and reviews NSG configuration; it does not demonstrate packet-level connectivity or prove traffic blocking through a live connection test.
