@@ -33,7 +33,8 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [x] Day 2 – Virtual network and Web/Application subnet creation
 - [x] Day 3 – Create Web and Application NSGs, associate them with the correct subnets, and review default inbound/outbound rules
 - [ ] Day 3 – Upload redacted Azure portal evidence screenshots
-- [ ] Day 4 – Configure and document custom NSG security rules
+- [x] Day 4 – Configure custom inbound SSH and RDP deny rules for the Web and Application NSGs; document source selection, rule priorities and intended traffic matrix
+- [ ] Day 4 – Upload redacted Azure portal evidence screenshots
 - [ ] Remaining tasks – Continue according to the project SOP
 
 ### Current Environment
@@ -52,5 +53,6 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [Day 1 – Environment setup and resource group creation](Day%201/README.md)
 - [Day 2 – Virtual network and subnet configuration](Day%202/README.md)
 - [Day 3 – Network Security Groups and subnet association](Day%203/README.md)
+- [Day 4 – Custom NSG inbound security rules](Day%204/README.md)
 
 **Documentation note:** Day 2 currently contains network address ranges that need to be reconciled with the approved project SOP and the actual Azure portal configuration before the final architecture is published.
