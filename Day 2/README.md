@@ -48,6 +48,17 @@ During the initial attempt to create `vnet-azsec-01`, we selected the **West Ind
 
 To identify the cause, we reviewed the failed deployment details in the Azure portal rather than assuming that the VNet configuration or address ranges were incorrect. The deployment error identified the region-restriction policy assignment, which showed that this was a subscription policy restriction and not a problem with the VNet name, CIDR address space, or subnet configuration.
 
+**How we checked the permitted regions in the Azure portal:**
+
+1. Sign in to the [Azure portal](https://portal.azure.com/).
+2. In the top search bar, search for **Policy** and open the **Policy** service.
+3. In the Policy left-hand navigation, open **Assignments**.
+4. Check the assignments at the subscription scope used by the lab. Locate **Allowed resource deployment regions** (the assignment named `sys.regionrestriction`).
+5. Open that policy assignment and review its **Parameters**. The allowed-location parameter lists the Azure regions permitted by that assignment. We used this list to identify a region we could select for the VNet deployment.
+6. To inspect the deployment failure itself, open the relevant **Resource group** in the Azure portal, select **Deployments** under its resource-management options, open the failed deployment, and review **Operation details** / the error message. The policy denial identifies the policy assignment responsible for blocking the selected location.
+
+The exact labels can vary slightly with portal updates and the policy's configuration. If the assignment is not visible at the subscription scope, check whether it is inherited from a parent management group or another scope, and confirm that you are viewing the same subscription used for the deployment. The allowed locations are determined by the policy assignment's configured parameters, not by a general list of regions available to every Azure customer.
+
 **Remediation:** We changed the deployment region from **West India** to **India South Central**, which was permitted by the policy. We then retried the VNet deployment, and Azure reported that the deployment succeeded. We retained the planned VNet address space (`10.0.0.0/16`) and subnet address plan.
 
 **What we learned:** Azure resource deployment can be restricted by Azure Policy, including policies that limit allowed locations. When a deployment fails, inspect the deployment error details and policy information to identify the actual cause before changing unrelated configuration. Always choose a region permitted by the subscription's policy assignments.
