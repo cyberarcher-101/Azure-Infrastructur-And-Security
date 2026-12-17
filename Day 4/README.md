@@ -126,13 +126,12 @@ The Day 4 evidence folder follows the same structure as Day 3. Add the actual, r
 
 | Evidence filename | Expected content | Evidence status |
 |---|---|---|
-| `04-nsg-web-inbound-rules.png` | Web NSG inbound rules showing the custom SSH/RDP deny rules and default rules | Upload pending |
-| `04-nsg-app-inbound-rules.png` | Application NSG inbound rules showing the custom SSH/RDP deny rules and default rules | Upload pending |
-| `04-nsg-web-ssh-rule.png` | Web NSG SSH deny rule configuration details | Upload pending |
-| `04-nsg-web-rdp-rule.png` | Web NSG RDP deny rule configuration details | Upload pending |
-| `04-nsg-app-ssh-rule.png` | Application NSG SSH deny rule configuration details | Upload pending |
-| `04-nsg-app-rdp-rule.png` | Application NSG RDP deny rule configuration details | Upload pending |
-| `04-traffic-matrix.png` | Documented intended network traffic matrix | Upload pending |
+| `01-web-nsg-existing-rules.png` | Existing inbound rules in Web NSG | Uploaded |
+| `02-app-nsg-existing-rules.png` | Existing inbound rules in Application NSG | Uploaded |
+| `03-web-nsg-custom-inbound-rules.png` | Web NSG custom inbound rules; SSH and RDP shown together | Uploaded |
+| `04-app-nsg-custom-inbound-rules.png` | Application NSG custom inbound rules; SSH and RDP shown together | Uploaded |
+
+Separate per-rule screenshots and a separate traffic-matrix screenshot were not captured. The traffic matrix remains documented in this README.
 
 ### Validation status
 
