@@ -35,7 +35,10 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [ ] Day 3 – Upload redacted Azure portal evidence screenshots
 - [x] Day 4 – Configure custom inbound SSH and RDP deny rules for the Web and Application NSGs; document source selection, rule priorities and intended traffic matrix
 - [ ] Day 4 – Upload redacted Azure portal evidence screenshots
+- [x] Day 5 – Review Web and Application NSG inbound/outbound rules, inspect subnet associations, and verify the VNet subnet configuration
 - [ ] Remaining tasks – Continue according to the project SOP
+
+**Day 5 validation note:** The configuration review was completed. No live connectivity or packet-level testing was performed, and no Day 5 screenshots were captured.
 
 ### Current Environment
 
@@ -44,7 +47,9 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 | Cloud platform | Microsoft Azure |
 | Subscription | Azure for Students |
 | Resource group | `rg-azsec-foundation` |
-| Region | India South Central (recorded in Day 2 documentation; verify against the deployed resource group) |
+| Virtual network | `vnet-azsec-01` |
+| Web subnet | `snet-web` — `10.0.1.0/24` |
+| Application subnet | `snet-app` — `10.0.2.0/24` |
 | Environment tag | `Lab` |
 | Project tag | `AzureSecurityFoundation` |
 
@@ -54,5 +59,6 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [Day 2 – Virtual network and subnet configuration](Day%202/README.md)
 - [Day 3 – Network Security Groups and subnet association](Day%203/README.md)
 - [Day 4 – Custom NSG inbound security rules](Day%204/README.md)
+- [Day 5 – Network Security Review](Day%205/README.md)
 
-**Documentation note:** Day 2 currently contains network address ranges that need to be reconciled with the approved project SOP and the actual Azure portal configuration before the final architecture is published.
+**Documentation note:** The daily README files contain the implementation details, portal navigation, concepts, and validation status for each day's work. Always distinguish configuration review from live connectivity testing.
