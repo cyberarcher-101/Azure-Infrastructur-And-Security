@@ -36,7 +36,6 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [x] Day 5 – Review Web and Application NSG inbound/outbound rules, inspect subnet associations, and verify the VNet subnet configuration
 - [ ] Remaining tasks – Continue according to the project SOP
 
-**Day 5 validation note:** The configuration review was completed. No live connectivity or packet-level testing was performed, and no Day 5 screenshots were captured.
 
 ### Current Environment
 
