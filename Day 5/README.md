@@ -171,4 +171,4 @@ The review reinforced how NSG rules filter traffic, how rule priority determines
 
 The confirmed subnet ranges are `10.0.1.0/24` for the Web subnet and `10.0.2.0/24` for the Application subnet.
 
-**Day 5 outcome:** Configuration review completed. No live connectivity testing was performed, and no screenshots were captured.
+
