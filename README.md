@@ -35,6 +35,7 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [x] Day 4 – Configure custom inbound SSH and RDP deny rules for the Web and Application NSGs; document source selection, rule priorities and intended traffic matrix
 - [x] Day 5 – Review Web and Application NSG inbound/outbound rules, inspect subnet associations, and verify the VNet subnet configuration
 - [x] Day 6 – Secure an Azure Storage Account: deployment, transport security, anonymous-access controls, selected-network restriction, data protection, encryption, and diagnostic-settings review
+- [x] Day 7 – Weekly infrastructure and security review: verify resources, naming, tags, network and storage configuration, and cost exposure
 
 
 ### Current Environment
@@ -58,5 +59,6 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [Day 4 – Custom NSG inbound security rules](Day%204/README.md)
 - [Day 5 – Network Security Review](Day%205/README.md)
 - [Day 6 – Secure an Azure Storage Account](Day%206/README.md)
+- [Day 7 – Weekly Infrastructure and Security Review](Day%207/README.md)
 
 **Documentation note:** The daily README files contain the implementation details, portal navigation, concepts, and validation status for each day's work. Always distinguish configuration review from live connectivity testing.
