@@ -166,7 +166,3 @@ Separate per-rule screenshots and a separate traffic-matrix screenshot were not 
 
 Custom inbound SSH and RDP deny rules were configured for both the Web and Application NSGs, using the Internet service tag as the source. Azure's default rules were retained, and the intended network traffic matrix and rule-selection rationale were documented.
 
-**Day 4 implementation:** Completed, as reported.  
-**GitHub documentation:** Added.  
-**Portal screenshots:** Pending upload.  
-**Packet-level testing:** Not performed.
