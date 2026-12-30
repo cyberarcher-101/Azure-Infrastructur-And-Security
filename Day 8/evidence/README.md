@@ -9,7 +9,7 @@ This folder stores screenshots supporting the Microsoft Entra ID security-group 
 | `01-entra-id-overview.png` | Microsoft Entra ID overview | Pending upload |
 | `02-security-group-details.png` | `grp-azsec-readers` details, group type and membership type | Pending upload |
 | `03-reader-role-assignment.png` | Reader role assignment showing the security group | Pending upload |
-| `04-rbac-validation.png` | Resource Group IAM Role assignments view | Pending upload |
+
 
 ## Screenshot handling
 
