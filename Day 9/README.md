@@ -31,6 +31,8 @@ The test user's sign-in name and temporary password are intentionally not includ
 - [x] Verified read access to the project Resource Group and reviewed its configuration.
 - [x] Attempted to modify the Resource Group tags using the test identity.
 - [x] Recorded the resulting `AuthorizationFailed` response as evidence that the write operation was not authorised.
+- [x] Attempted to create a new Azure resource using the test identity and confirmed that the operation was denied.
+- [x] Attempted to delete an Azure resource using the test identity and confirmed that the operation was denied.
 - [x] Prepared the RBAC validation results and documented the testing boundary.
 
 ## Implementation Procedure
@@ -99,10 +101,10 @@ The failed operation is evidence of an enforced write restriction. It should not
 | Resource Group visibility | Read allowed | Read access available | Pass |
 | Resource configuration review | Read allowed | Reviewed using test identity | Pass |
 | Modify Resource Group tags | Write denied | `AuthorizationFailed` | Pass |
-| Create a new Azure resource | Write denied | Not separately tested | Not tested |
-| Delete an Azure resource | Delete denied | Not tested | Not tested |
+| Create a new Azure resource | Write denied | Denied for Jon Smith | Pass |
+| Delete an Azure resource | Delete denied | Denied for Jon Smith | Pass |
 
-**Interpretation:** The successful read-access review and denied tag modification demonstrate the intended read-only behaviour for the tested operations. Create and delete operations were not separately attempted, so they are recorded as **Not tested** rather than assumed to have been tested.
+**Interpretation:** The successful read-access review and denied tag modification demonstrate the intended read-only behaviour for the tested operations. The separate create and delete attempts were also denied for Jon Smith. These results are consistent with the Reader role, provided no other direct, inherited, or group-based role assignment grants additional permissions.
 
 ## Key Concepts
 
@@ -139,7 +141,7 @@ The Reader role assignment in this exercise concerns Azure resource management o
 2. **Group-based administration:** Membership in `grp-azsec-readers` provides a central way to manage read-only access.
 3. **Least privilege:** Reader grants resource visibility without granting general write or delete permissions.
 4. **Resource Group scope:** The role assignment is limited to the project Resource Group rather than the entire subscription.
-5. **Evidence-based validation:** The denied tag modification provides observable evidence that a write operation was blocked.
+5. **Evidence-based validation:** The denied tag modification and denied create/delete attempts provide observable evidence that write and delete operations were blocked.
 
 ## Evidence
 
@@ -151,6 +153,8 @@ Recommended screenshots for this activity:
 | `05-group-membership.png` | Jon Smith listed as a member of `grp-azsec-readers` |
 | `06-reader-access.png` | Resource Group or resource configuration visible in the test-user session |
 | `07-write-access-denied.png` | `AuthorizationFailed` response from the attempted tag modification |
+| `08-resource-creation-denied.png` | Denied attempt to create a new Azure resource |
+| `09-resource-deletion-denied.png` | Denied attempt to delete an Azure resource |
 
 Only upload screenshots that were actually captured. Redact tenant IDs, subscription IDs, user principal names, email addresses, and other personal identifiers. Never upload passwords, access tokens, secrets, private keys, connection strings, or authentication QR codes.
 
@@ -158,7 +162,7 @@ Only upload screenshots that were actually captured. Redact tenant IDs, subscrip
 
 - The tag modification attempt was denied with `AuthorizationFailed`, consistent with the Reader role.
 - Resource visibility and configuration review were performed using the separate test identity.
-- Create and delete operations were not separately tested and are therefore marked **Not tested**.
+- Attempts to create and delete an Azure resource were separately performed using Jon Smith and were denied.
 - Azure RBAC permissions are cumulative. Other direct, group-based, inherited, or elevated role assignments could grant additional permissions; the test results should be interpreted in the context of the access assignments present during testing.
 - Role and group membership changes can take time to propagate. A fresh sign-in may be required after membership changes.
 
@@ -166,6 +170,6 @@ Only upload screenshots that were actually captured. Redact tenant IDs, subscrip
 
 Day 9 completed the effective-access validation of the group-based Azure RBAC configuration. A separate Microsoft Entra ID user named **Jon Smith** was created and added to the `grp-azsec-readers` security group. The group had the built-in Reader role assigned at the `rg-azsec-foundation` Resource Group scope from Day 8.
 
-Using the test identity, read access to the project Resource Group and its configuration was reviewed. An attempt to modify the Resource Group tags returned `AuthorizationFailed`, demonstrating that the tested write operation was not authorised.
+Using the test identity, read access to the project Resource Group and its configuration was reviewed. An attempt to modify the Resource Group tags returned `AuthorizationFailed`, demonstrating that the tested write operation was not authorised. Separate attempts to create and delete Azure resources were also denied.
 
-This exercise demonstrated how Microsoft Entra ID group membership works with Azure RBAC to provide scoped, read-only access. Create and delete operations were not separately tested and remain documented as not tested.
+This exercise demonstrated how Microsoft Entra ID group membership works with Azure RBAC to provide scoped, read-only access. Create and delete attempts were both denied, providing further evidence of the intended read-only access model.
