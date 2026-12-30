@@ -184,7 +184,6 @@ Recommended evidence:
 | `01-entra-id-overview.png` | Microsoft Entra ID overview |
 | `02-security-group-details.png` | `grp-azsec-readers` group details, including group type and membership type |
 | `03-reader-role-assignment.png` | Reader role assignment with the security group as principal |
-| `04-rbac-validation.png` | Resource Group IAM Role assignments view showing the Reader assignment |
 
 Only upload screenshots that were actually captured. Redact subscription IDs, tenant IDs, personal email addresses, and other sensitive identifiers. Never include passwords, access tokens, secrets, private keys, or authentication QR codes.
 
@@ -193,5 +192,3 @@ Only upload screenshots that were actually captured. Redact subscription IDs, te
 Day 8 implemented the identity and access-control foundation for the Azure infrastructure lab. A Microsoft Entra ID security group named `grp-azsec-readers` was created, and the built-in Reader role was assigned to that group at the `rg-azsec-foundation` Resource Group scope.
 
 This demonstrates group-based access management and the principle of least privilege. The assignment was reviewed in Azure IAM to verify the principal, role, and scope.
-
-The next activity is Day 9 – validate effective access. The goal will be to distinguish the permissions recorded in the role assignment from the permissions an identity can actually exercise, using a second test identity if available.
