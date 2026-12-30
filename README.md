@@ -37,6 +37,7 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [x] Day 6 – Secure an Azure Storage Account: deployment, transport security, anonymous-access controls, selected-network restriction, data protection, encryption, and diagnostic-settings review
 - [x] Day 7 – Weekly infrastructure and security review: verify resources, naming, tags, network and storage configuration, and cost exposure
 - [x] Day 8 – Create a Microsoft Entra ID security group and assign the built-in Reader role at the project Resource Group scope
+- [x] Day 9 – Create a separate test identity, add it to the Reader group, and validate effective read-only access and a denied write operation
 
 
 ### Current Environment
@@ -62,5 +63,6 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [Day 6 – Secure an Azure Storage Account](Day%206/README.md)
 - [Day 7 – Weekly Infrastructure and Security Review](Day%207/README.md)
 - [Day 8 – Microsoft Entra ID Security Group and Azure RBAC](Day%208/README.md)
+- [Day 9 – Azure RBAC Effective Access Validation](Day%209/README.md)
 
 **Documentation note:** The daily README files contain the implementation details, portal navigation, concepts, and validation status for each day's work. Always distinguish configuration review from live connectivity testing.
