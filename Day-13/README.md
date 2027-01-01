@@ -35,7 +35,7 @@ Before publishing screenshots, redact personal email addresses, subscription IDs
 - [x] Azure Activity Log opened and reviewed.
 - [x] A delete-related management event was opened for inspection.
 - [x] Two screenshots were captured for evidence.
-- [ ] Screenshots uploaded to this repository's `evidence/` directory.
+- [x] Screenshots uploaded to this repository's `evidence/` directory.
 
 ## Key Learning
 
