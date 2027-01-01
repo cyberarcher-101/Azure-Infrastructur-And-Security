@@ -38,7 +38,9 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [x] Day 7 – Weekly infrastructure and security review: verify resources, naming, tags, network and storage configuration, and cost exposure
 - [x] Day 8 – Create a Microsoft Entra ID security group and assign the built-in Reader role at the project Resource Group scope
 - [x] Day 9 – Create a separate test identity, add it to the Reader group, and validate effective read-only access and a denied write operation
-
+- [x] Day 10 – Assign Azure Policy security baselines in Audit mode and review Storage Account compliance
+- [x] Day 11 – Investigate a non-compliant Storage Account policy result, remediate the network access configuration, and verify the subsequent compliant result
+- [x] Day 12 – Apply a `CanNotDelete` resource lock, verify that Azure blocks a Storage Account deletion request, and remove the temporary lock
 
 ### Current Environment
 
@@ -50,6 +52,7 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 | Virtual network | `vnet-azsec-01` |
 | Web subnet | `snet-web` — `10.0.1.0/24` |
 | Application subnet | `snet-app` — `10.0.2.0/24` |
+| Storage Account | `stazsec250874` |
 | Environment tag | `Lab` |
 | Project tag | `AzureSecurityFoundation` |
 
@@ -64,5 +67,7 @@ The project is designed as a progressive learning portfolio, using an Azure for 
 - [Day 7 – Weekly Infrastructure and Security Review](Day%207/README.md)
 - [Day 8 – Microsoft Entra ID Security Group and Azure RBAC](Day%208/README.md)
 - [Day 9 – Azure RBAC Effective Access Validation](Day%209/README.md)
+- [Day 11 – Azure Policy Investigation and Remediation](Day-11/README.md)
+- [Day 12 – Azure Resource Locks: Deletion Protection](Day-12/README.md)
 
-**Documentation note:** The daily README files contain the implementation details, portal navigation, concepts, and validation status for each day's work. Always distinguish configuration review from live connectivity testing.
+**Documentation note:** The daily README files contain the implementation details, portal navigation, concepts, and validation status for each day's work. Always distinguish configuration review from live connectivity testing. Screenshots should be added to each day's evidence directory after sensitive identifiers have been redacted.
